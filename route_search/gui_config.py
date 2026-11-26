@@ -1,0 +1,31 @@
+# Ruudukon koon asetukset
+GRID_ROWS = 60
+GRID_COLS = 60
+CELL_SIZE = 10
+
+# Ikkunan koko
+WINDOW_WIDTH = GRID_COLS * CELL_SIZE
+WINDOW_HEIGHT = GRID_ROWS * CELL_SIZE
+
+# Värit RGB-muodossa
+WHITE = (255, 255, 255)
+BLACK = (0, 0, 0)
+LIGHT_GRAY = (220, 220, 220)
+
+GREEN = (0, 180, 0)
+RED = (220, 0, 0)
+BLUE = (40, 100, 220)
+YELLOW = (240, 220, 80)
+ORANGE = (255, 150, 0)
+
+# Visualisoinnin asetukset
+VISITED_ANIMATION_DELAY_MS = 10
+PATH_ANIMATION_DELAY_MS = 20
+
+# Ajoneuvon visualisointi
+VEHICLE_MOVE_DELAY_MS = 150
+
+# Satunnaisten esteiden asetukset
+RANDOM_OBSTACLE_PROBABILITY = 0.20
+RANDOM_SEED = 12
+
