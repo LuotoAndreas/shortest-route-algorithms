@@ -10,13 +10,13 @@ python -m venv .venv
 python -m pip install -r requirements.txt
 ```
 
-Käynnistä käyttöliittymä:
+Käynnistä käyttöliittymä (Tämä on vain visualisointia varten, tulosten kannalta turha):
 
 ```bash
 python -m route_search.gui
 ```
 
-Aja tutkimusskripti(Tämä vie joitakin minuutteja):
+Oikeita tuloksia varten tutkimusskriptin ajamiskomento(Tämä vie joitakin minuutteja):
 
 ```bash
 python -m route_search.experiment run --enable-final-run
@@ -26,14 +26,4 @@ Muodosta taulukot mediaaneista sekä ala- ja yläkvartiilit
 ```bash
 python -m route_search.summarize
 ```
-
-Tulokset tallentuvat `output/`-hakemistoon seuraavilla nimillä:
-
-- `experiment_scenarios.csv`
-- `experiment_scenario_events.csv`
-- `experiment_results.csv`
-- `experiment_event_results.csv`
-- `experiment_timing_samples.csv`
-- `experiment_metadata.json`
-- `experiment_summary.csv`
-- `algorithm_comparisons.csv`
+Tämä luo tiedostot ja muodostaa taulukon komentoriville ymmärrettävämmässä muodossa
